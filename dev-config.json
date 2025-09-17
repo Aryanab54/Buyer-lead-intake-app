@@ -1,0 +1,38 @@
+{
+  "name": "Buyer Lead Intake App",
+  "version": "1.0.0",
+  "services": {
+    "backend": {
+      "port": 3001,
+      "url": "http://localhost:3001",
+      "apiPath": "/api",
+      "directory": "./backend"
+    },
+    "frontend": {
+      "port": 3008,
+      "url": "http://localhost:3008",
+      "directory": "./frontend"
+    },
+    "database": {
+      "type": "mysql",
+      "host": "localhost",
+      "port": 8889,
+      "name": "buyer_lead_intake_db"
+    }
+  },
+  "endpoints": {
+    "auth": {
+      "login": "POST /api/auth/login",
+      "verify": "POST /api/auth/verify"
+    },
+    "buyers": {
+      "list": "GET /api/buyers",
+      "create": "POST /api/buyers",
+      "get": "GET /api/buyers/:id",
+      "update": "PUT /api/buyers/:id",
+      "delete": "DELETE /api/buyers/:id",
+      "import": "POST /api/buyers/import",
+      "export": "GET /api/buyers/export"
+    }
+  }
+}

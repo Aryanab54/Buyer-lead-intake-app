@@ -1,0 +1,25 @@
+{
+  "name": "buyer-lead-intake-app",
+  "version": "1.0.0",
+  "description": "Full-stack buyer lead intake application with React frontend and Node.js backend",
+  "scripts": {
+    "start": "./start.sh",
+    "test-connection": "node test-connection.js",
+    "install:all": "npm run install:backend && npm run install:frontend",
+    "install:backend": "cd backend && npm install",
+    "install:frontend": "cd frontend && npm install",
+    "dev:backend": "cd backend && npm run dev",
+    "dev:frontend": "cd frontend && npm start",
+    "test": "npm run test:backend && npm run test:frontend",
+    "test:backend": "cd backend && npm test",
+    "test:frontend": "cd frontend && npm test",
+    "build": "cd frontend && npm run build",
+    "setup": "npm run install:all && cd backend && npx prisma generate && npx prisma db push",
+    "verify": "node verify-setup.js",
+    "db:reset": "cd backend && npx prisma db push --force-reset",
+    "db:seed": "cd backend && node -e \"console.log('Database seeding not implemented yet')\""
+  },
+  "keywords": ["buyer", "lead", "intake", "react", "nodejs", "prisma"],
+  "author": "",
+  "license": "ISC"
+}
